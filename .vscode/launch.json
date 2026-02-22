@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "japanese-learning-app",
+            "cwd": "japanese-learning-app",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "japanese-learning-app (profile mode)",
+            "cwd": "japanese-learning-app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "japanese-learning-app (release mode)",
+            "cwd": "japanese-learning-app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
